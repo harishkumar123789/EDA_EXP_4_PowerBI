@@ -69,8 +69,10 @@ Create the following measures:
     Add meaningful titles to the visualizations.
     Analyze the results and identify useful business insights.      
 
-**Output**
+## Output
+<img width="1196" height="667" alt="Screenshot 2026-12-08 092615" src="https://github.com/user-attachments/assets/4993a367-9db5-45a1-8308-7ca5c4070ba3" />
 
 
-**Result**
+
+## Result
 Thus, the sales data was successfully prepared and analyzed using Power BI. Bivariat
